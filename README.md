@@ -45,10 +45,10 @@ Projects are ordered by relevance to my AI Engineer direction: LLM infrastructur
 
 A modular framework for building and experimenting with retrieval-augmented generation systems. The architecture is designed around replaceable components and clear boundaries across ingestion, chunking, retrieval, routing, models, governance, evaluation, and observability.
 
-**Engineering themes:** modular architecture · retrieval plugins · multimodal data planes · evaluation · observability
+**Engineering themes:** composition graphs · deterministic execution · BM25/RRF retrieval · traces · metrics · evaluation
 
 <p align="center">
-  <img src="./assets/rag-module.jpg" alt="RAG system concept: document sources flow through ingestion, embeddings and retrieval into a grounded answer" width="92%">
+  <img src="https://raw.githubusercontent.com/payamfirouzfar/payamfirouzfar.github.io/main/assets/ragtorch-architecture.svg" alt="ragtorch composition graph, deterministic execution, tracing and evaluation" width="100%">
 </p>
 
 ### 02 · workrag — Agentic knowledge workflows
@@ -59,7 +59,7 @@ An applied LLM/RAG project connecting knowledge retrieval with practical workflo
 **Engineering themes:** RAG · workflow orchestration · structured information · agent-assisted tasks
 
 <p align="center">
-  <img src="./assets/workrag.jpg" alt="Layered agentic workflow concept" width="72%">
+  <img src="https://raw.githubusercontent.com/payamfirouzfar/payamfirouzfar.github.io/main/assets/workrag-workflow.svg" alt="AI Career OS workflow: resume ingestion, job source discovery, verification, ranking and human approval" width="100%">
 </p>
 
 ### 03 · GRAM-GRACE — Graph-relational adaptive memory
@@ -70,18 +70,18 @@ An experimental graph-aware extension of model editing, investigating how relati
 **Research themes:** model editing · knowledge graphs · adaptive locality · edit success · retention
 
 <p align="center">
-  <img src="./assets/gram-grace.jpg" alt="Graph-relational model editing concept" width="72%">
+  <img src="https://raw.githubusercontent.com/payamfirouzfar/payamfirouzfar.github.io/main/assets/model-editing-research.svg" alt="Research concept showing graph-aware adaptive locality and model edit evaluation" width="100%">
 </p>
 
 ### 04 · Adaptive Business Brain — Company knowledge assistant
 
 <p align="center"><img src="https://raw.githubusercontent.com/payamfirouzfar/payamfirouzfar.github.io/main/assets/business-brain-architecture.svg" alt="Local LLM, PostgreSQL and pgvector company knowledge assistant architecture" width="100%"></p>
-An applied product direction combining a local language model with RAG for company knowledge and customer/sales assistance.
+An applied product architecture exploring how a local language model and RAG can support internal company knowledge and customer/sales workflows.
 
 **Engineering themes:** local LLM · retrieval · PostgreSQL/pgvector · FastAPI · business workflows
 
 <p align="center">
-  <img src="./assets/adaptive-business-brain.jpg" alt="Business intelligence dashboard concept" width="72%">
+  
 </p>
 
 ### 05 · RAG and LLM experiments
