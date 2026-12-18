@@ -47,7 +47,9 @@ A modular framework for building and experimenting with retrieval-augmented gene
 
 **Engineering themes:** modular architecture · retrieval plugins · multimodal data planes · evaluation · observability
 
-![Isometric RAG architecture](./assets/rag-architecture-3d.svg)
+<p align="center">
+  <img src="./assets/rag-module.jpg" alt="RAG system concept: document sources flow through ingestion, embeddings and retrieval into a grounded answer" width="92%">
+</p>
 
 ### 02 · workrag — Agentic knowledge workflows
 [**Repository →**](https://github.com/payamfirouzfar/workrag)
@@ -56,7 +58,9 @@ An applied LLM/RAG project connecting knowledge retrieval with practical workflo
 
 **Engineering themes:** RAG · workflow orchestration · structured information · agent-assisted tasks
 
-![Isometric agent workflow architecture](./assets/agent-workflow-3d.svg)
+<p align="center">
+  <img src="./assets/workrag.jpg" alt="Layered agentic workflow concept" width="72%">
+</p>
 
 ### 03 · GRAM-GRACE — Graph-relational adaptive memory
 Research project · selected thesis/experimental code is not presented as a public repository.
@@ -65,14 +69,25 @@ An experimental graph-aware extension of model editing, investigating how relati
 
 **Research themes:** model editing · knowledge graphs · adaptive locality · edit success · retention
 
-![Isometric graph-aware model editing concept](./assets/graph-model-editing-3d.svg)
+<p align="center">
+  <img src="./assets/gram-grace.jpg" alt="Graph-relational model editing concept" width="72%">
+</p>
 
-### 04 · RAG and LLM experiments
+### 04 · Adaptive Business Brain — Company knowledge assistant
+An applied product direction combining a local language model with RAG for company knowledge and customer/sales assistance.
+
+**Engineering themes:** local LLM · retrieval · PostgreSQL/pgvector · FastAPI · business workflows
+
+<p align="center">
+  <img src="./assets/adaptive-business-brain.jpg" alt="Business intelligence dashboard concept" width="72%">
+</p>
+
+### 05 · RAG and LLM experiments
 [**RAG**](https://github.com/payamfirouzfar/RAG) · [**c-rag**](https://github.com/payamfirouzfar/c-rag) · [**namazi-rag**](https://github.com/payamfirouzfar/namazi-rag) · [**LLM**](https://github.com/payamfirouzfar/LLM)
 
 A collection of hands-on repositories and experiments around language models and retrieval-augmented generation. These complement the more structured RAG-MODULE work.
 
-### 05 · Applied machine learning and data systems
+### 06 · Applied machine learning and data systems
 [**Music Generation**](https://github.com/payamfirouzfar/music-generation) · [**Social Network Analytics**](https://github.com/payamfirouzfar/Social-Network-Analytics) · [**Apache Spark Project**](https://github.com/payamfirouzfar/apache-sparks-project) · [**Data Warehouse**](https://github.com/payamfirouzfar/datawarehouse)
 
 Supporting experience across deep-learning experiments, graph/network analysis, distributed data processing, and analytical data architecture.
