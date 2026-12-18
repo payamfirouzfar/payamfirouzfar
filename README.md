@@ -1,85 +1,129 @@
-<!-- Profile README for github.com/payamfirouzfar -->
-
+<!-- Profile README | Payam Firouzfar -->
 <div align="center">
 
-# Payam Firouzfar
+# PAYAM FIROUZFAR
 
-### AI Engineer · LLM Systems · Retrieval-Augmented Generation · Applied Machine Learning
+### AI ENGINEER · LLM SYSTEMS · RAG · AGENTIC AI · APPLIED ML
 
-Building reliable, testable AI systems — from retrieval and model adaptation to agentic workflows.
+**I engineer AI systems that can retrieve, reason, act, and be evaluated.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A7F68?style=for-the-badge&logo=githubpages&logoColor=white)](https://payamfirouzfar.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/payamfirouzfar)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/payamfirouz)
+From modular retrieval infrastructure and model editing research to practical agentic workflows.
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0A7F68?style=for-the-badge&logo=githubpages&logoColor=white)](https://payamfirouzfar.github.io/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/payamfirouzfar)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/payamfirouz)
 
 </div>
 
 ---
 
-## About
+## Engineering profile
 
-I'm an AI engineer with a background in data science and business informatics. I work on the engineering and research challenges behind modern AI applications, with a focus on making LLM-powered systems useful, measurable, and dependable.
+I focus on the engineering layer between foundation models and dependable AI products: data ingestion, retrieval, context construction, model integration, orchestration, evaluation, and production-minded software design.
 
-My interests span retrieval-augmented generation, foundation models, model editing, graph-based learning, evaluation, and agentic systems. I enjoy taking ideas from papers and prototypes into modular software that can be tested and improved.
+My work combines **AI engineering and applied research**. I am especially interested in systems where quality is measurable: retrieval relevance, grounded answers, edit success, knowledge retention, latency, and reliable task completion.
 
-- **Focus:** LLM engineering, RAG, agentic AI, applied machine learning
-- **Research:** model editing, continual knowledge updates, graph-aware methods, explainable AI
-- **Engineering:** Python services, retrieval pipelines, data systems, evaluation and observability
-- **Education:** Data Science and Business Informatics — University of Pisa
+| Area | What I build and investigate |
+|---|---|
+| **LLM engineering** | Model integration, inference workflows, prompt/context design, evaluation |
+| **RAG systems** | Ingestion, chunking, embeddings, vector retrieval, reranking, grounded generation |
+| **Agentic AI** | Tool-using workflows, orchestration, state, verification, task execution |
+| **Model editing** | Targeted knowledge updates, locality, edit success and retention |
+| **Graph-based AI** | Knowledge graphs, relational structure, topology-aware adaptation |
+| **ML engineering** | Reproducible experiments, data pipelines, model evaluation and Python services |
 
-## Selected work
+**Education:** Data Science and Business Informatics — University of Pisa.
 
-### [RAG-MODULE](https://github.com/payamfirouzfar/RAG-MODULE)
-A modular foundation for building and experimenting with retrieval-augmented generation systems. The project explores pluggable retrieval, routing, chunking, model components, multimodal data paths, evaluation, governance, and observability.
+---
 
-### [workrag](https://github.com/payamfirouzfar/workrag)
-An applied RAG/LLM project focused on connecting knowledge to practical workflows.
+## Featured AI engineering work
 
-### [Social Network Analytics](https://github.com/payamfirouzfar/Social-Network-Analytics)
-Network analysis workflows for studying relationships and structure in real-world datasets.
+Projects are ordered by relevance to my AI Engineer direction: LLM infrastructure first, then agentic applications, model adaptation research, and supporting ML systems.
 
-### [Data Warehouse](https://github.com/payamfirouzfar/datawarehouse)
-Data warehousing and analytics engineering work, including structured data pipelines and analytical modelling.
+### 01 · RAG-MODULE — Modular RAG infrastructure
+[**Repository →**](https://github.com/payamfirouzfar/RAG-MODULE)
 
-### [Apache Spark Project](https://github.com/payamfirouzfar/apache-sparks-project)
-Distributed data processing and large-scale data analysis with Apache Spark.
+A modular framework for building and experimenting with retrieval-augmented generation systems. The architecture is designed around replaceable components and clear boundaries across ingestion, chunking, retrieval, routing, models, governance, evaluation, and observability.
 
-### [Music Generation](https://github.com/payamfirouzfar/music-generation)
-Experiments with deep learning approaches for symbolic music and sequence generation.
+**Engineering themes:** modular architecture · retrieval plugins · multimodal data planes · evaluation · observability
 
-> I also work on graph-aware model editing and adaptive memory research. Some thesis and experimental repositories are research work in progress.
+![Isometric RAG architecture](./assets/rag-architecture-3d.svg)
 
-## Technical interests & tools
+### 02 · workrag — Agentic knowledge workflows
+[**Repository →**](https://github.com/payamfirouzfar/workrag)
 
-**AI / ML**  
-Python · PyTorch · TensorFlow · scikit-learn · Hugging Face · Transformers · NLP · Model Evaluation
+An applied LLM/RAG project connecting knowledge retrieval with practical workflows. My broader AI Career OS direction explores how agents can support profile understanding, opportunity discovery, evidence-based matching, verification, ranking, and application preparation.
 
-**LLM Engineering**  
-RAG · Embeddings · Vector Search · FAISS · pgvector · Prompt & Retrieval Evaluation · Agentic Workflows
+**Engineering themes:** RAG · workflow orchestration · structured information · agent-assisted tasks
 
-**Backend & Data**  
-FastAPI · PostgreSQL · SQL · Apache Spark · PySpark · Data Engineering
+![Isometric agent workflow architecture](./assets/agent-workflow-3d.svg)
 
-**Infrastructure & Practices**  
-Git · Linux · Docker · Kubernetes · Kafka · Testing · Reproducible Experiments · Observability
+### 03 · GRAM-GRACE — Graph-relational adaptive memory
+Research project · selected thesis/experimental code is not presented as a public repository.
 
-## Current research interests
+An experimental graph-aware extension of model editing, investigating how relational structure and graph topology can guide adaptive locality around knowledge updates. The research evaluates the balance between successfully applying edits and preserving unrelated knowledge.
 
-- **Reliable RAG:** retrieval quality, grounding, citations, evaluation, and multimodal retrieval.
-- **Model editing & memory:** targeted knowledge updates, edit success, locality, and retention.
-- **Graph-aware AI:** using relational structure and topology to improve knowledge representation and adaptation.
-- **Agentic systems:** dependable tool use, workflow orchestration, and measurable task completion.
+**Research themes:** model editing · knowledge graphs · adaptive locality · edit success · retention
 
-## Connect
+![Isometric graph-aware model editing concept](./assets/graph-model-editing-3d.svg)
 
-I'm interested in AI engineering, LLM systems, applied research, and open-source collaboration.
+### 04 · RAG and LLM experiments
+[**RAG**](https://github.com/payamfirouzfar/RAG) · [**c-rag**](https://github.com/payamfirouzfar/c-rag) · [**namazi-rag**](https://github.com/payamfirouzfar/namazi-rag) · [**LLM**](https://github.com/payamfirouzfar/LLM)
 
-- Portfolio: [payamfirouzfar.github.io](https://payamfirouzfar.github.io/)
-- GitHub: [@payamfirouzfar](https://github.com/payamfirouzfar)
-- LinkedIn: [linkedin.com/in/payamfirouz](https://linkedin.com/in/payamfirouz)
+A collection of hands-on repositories and experiments around language models and retrieval-augmented generation. These complement the more structured RAG-MODULE work.
+
+### 05 · Applied machine learning and data systems
+[**Music Generation**](https://github.com/payamfirouzfar/music-generation) · [**Social Network Analytics**](https://github.com/payamfirouzfar/Social-Network-Analytics) · [**Apache Spark Project**](https://github.com/payamfirouzfar/apache-sparks-project) · [**Data Warehouse**](https://github.com/payamfirouzfar/datawarehouse)
+
+Supporting experience across deep-learning experiments, graph/network analysis, distributed data processing, and analytical data architecture.
+
+---
+
+## Technical stack
 
 <div align="center">
 
-*Build systems that work. Measure what matters. Keep learning.*
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=222)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+**LLM & retrieval:** Transformers · embeddings · vector search · FAISS · pgvector · RAG evaluation  
+**ML & data:** scikit-learn · PyTorch · TensorFlow · pandas · NumPy · PySpark · SQL  
+**Backend & systems:** FastAPI · PostgreSQL · Docker · Kubernetes · Kafka · Linux · Git  
+**Engineering practices:** modular design · testing · reproducible experiments · observability · performance evaluation
+
+---
+
+## Research direction
+
+- **Reliable LLM applications:** how to improve grounding, retrieval quality, citation quality, and end-to-end evaluation.
+- **Model editing and adaptive memory:** how to update model knowledge while preserving unrelated capabilities.
+- **Graph-aware learning:** how relational structure can improve knowledge representation and targeted adaptation.
+- **Agentic systems:** how to make tool-using systems more verifiable, robust, and useful in real workflows.
+
+## What I value
+
+**Useful over flashy. Measurable over anecdotal. Modular over monolithic.**
+
+I like building systems where each stage can be inspected, tested, compared, and improved.
+
+---
+
+<div align="center">
+
+### LET'S BUILD RELIABLE AI SYSTEMS
+
+[Portfolio](https://payamfirouzfar.github.io/) · [GitHub](https://github.com/payamfirouzfar) · [LinkedIn](https://linkedin.com/in/payamfirouz)
+
+<sub>Always learning. Always building.</sub>
 
 </div>
