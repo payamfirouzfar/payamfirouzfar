@@ -83,7 +83,7 @@ An applied product direction combining a local language model with RAG for compa
 </p>
 
 ### 05 · RAG and LLM experiments
-[**RAG**](https://github.com/payamfirouzfar/RAG) · [**c-rag**](https://github.com/payamfirouzfar/c-rag) · [**namazi-rag**](https://github.com/payamfirouzfar/namazi-rag) · [**LLM**](https://github.com/payamfirouzfar/LLM)
+[**RAG**](https://github.com/payamfirouzfar/RAG) · [**namazi-rag**](https://github.com/payamfirouzfar/namazi-rag)
 
 A collection of hands-on repositories and experiments around language models and retrieval-augmented generation. These complement the more structured RAG-MODULE work.
 
