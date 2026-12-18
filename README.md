@@ -43,9 +43,9 @@ Projects are ordered by relevance to my AI Engineer direction: LLM infrastructur
 ### 01 · RAG-MODULE — Modular RAG infrastructure
 [**Repository →**](https://github.com/payamfirouzfar/RAG-MODULE)
 
-A modular framework for building and experimenting with retrieval-augmented generation systems. The architecture is designed around replaceable components and clear boundaries across ingestion, chunking, retrieval, routing, models, governance, evaluation, and observability.
+A provider-independent RAG runtime built around composable modules. Its current core includes graph-based composition, deterministic execution planning, an execution engine with run/trace/metrics lifecycle, model-agnostic evaluation, and lexical retrieval primitives.
 
-**Engineering themes:** composition graphs · deterministic execution · BM25/RRF retrieval · traces · metrics · evaluation
+**Engineering themes:** composition graphs · execution plans · run traces · metrics · BM25 · reciprocal rank fusion
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/payamfirouzfar/payamfirouzfar.github.io/main/assets/ragtorch-architecture.svg" alt="ragtorch composition graph, deterministic execution, tracing and evaluation" width="100%">
@@ -75,14 +75,14 @@ An experimental graph-aware extension of model editing, investigating how relati
 
 ### 04 · Adaptive Business Brain — Company knowledge assistant
 
-<p align="center"><img src="https://raw.githubusercontent.com/payamfirouzfar/payamfirouzfar.github.io/main/assets/business-brain-architecture.svg" alt="Local LLM, PostgreSQL and pgvector company knowledge assistant architecture" width="100%"></p>
-An applied product architecture exploring how a local language model and RAG can support internal company knowledge and customer/sales workflows.
+An applied architecture concept exploring how a local language model and retrieval can support internal company knowledge and customer/sales workflows.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/payamfirouzfar/payamfirouzfar.github.io/main/assets/business-brain-architecture.svg" alt="Company knowledge assistant architecture: internal content, PostgreSQL and pgvector retrieval, local model and business UI" width="100%">
+</p>
 
 **Engineering themes:** local LLM · retrieval · PostgreSQL/pgvector · FastAPI · business workflows
 
-<p align="center">
-  
-</p>
 
 ### 05 · RAG and LLM experiments
 [**RAG**](https://github.com/payamfirouzfar/RAG) · [**namazi-rag**](https://github.com/payamfirouzfar/namazi-rag)
