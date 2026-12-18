@@ -74,6 +74,8 @@ An experimental graph-aware extension of model editing, investigating how relati
 </p>
 
 ### 04 · Adaptive Business Brain — Company knowledge assistant
+
+<p align="center"><img src="https://raw.githubusercontent.com/payamfirouzfar/payamfirouzfar.github.io/main/assets/business-brain-architecture.svg" alt="Local LLM, PostgreSQL and pgvector company knowledge assistant architecture" width="100%"></p>
 An applied product direction combining a local language model with RAG for company knowledge and customer/sales assistance.
 
 **Engineering themes:** local LLM · retrieval · PostgreSQL/pgvector · FastAPI · business workflows
